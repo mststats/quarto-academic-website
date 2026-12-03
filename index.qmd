@@ -47,7 +47,10 @@ about:
 
 :::{#hero-heading}
 
-I am an Associate Professor of Statistics in the [School of Mathematics and Statistics](https://www.ucd.ie/mathstat/) at [University College Dublin](https://www.ucd.ie/), where I also serve as Head of Graduate Teaching and Learning and Director of [Online Programmes in Data Analytics](https://www.ucd.ie/online/dataanalytics). Before joining UCD as faculty, I was a Postdoctoral Researcher in Simon Myers' group in the Department of Statistics and a Junior Research Fellow at Mansfield College, University of Oxford.
+I am an Associate Professor of Statistics in the [School of Mathematics and Statistics](https://www.ucd.ie/mathstat/) at [University College Dublin](https://www.ucd.ie/), where I also serve as Head of Graduate Teaching and Learning and Director of [Online Programmes in Data Analytics](https://www.ucd.ie/online/dataanalytics). I am also a Principal Investigator at the [Rinn Artificial Intelligence Centre](https://www.rinn-ai.ie/).
+
+
+Before joining UCD as faculty, I was a Postdoctoral Researcher in Simon Myers' group in the Department of Statistics and a Junior Research Fellow at Mansfield College, University of Oxford.
 
 My research develops statistical and computational methods—including Bayesian inference, latent variable and network models, Hidden Markov Models, and statistical machine learning—motivated by substantive problems in **population and statistical genetics**, **social and ecological network analysis**, **palaeoclimate reconstruction**, and **text and sentiment modelling**. Explore my [selected publications](publications.qmd), [open-source software](software.qmd), or [research projects by topic](projects.qmd).
 
